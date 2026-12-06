@@ -87,12 +87,12 @@ class Swarlok:
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Swarlok&show_icons=true&theme=github_dark&hide_border=true&count_private=true" alt="stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Swarlok&layout=compact&theme=github_dark&hide_border=true" alt="top languages" />
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Swarlok&theme=github_dark" alt="stats" />
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Swarlok&theme=github_dark" alt="most committed languages" />
 
 <img src="https://streak-stats.demolab.com/?user=Swarlok&theme=github-dark-blue&hide_border=true" alt="streak" />
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Swarlok&bg_color=0d1117&color=2c9fd8&line=2c9fd8&point=ffffff&area=true&hide_border=true" alt="activity graph" />
+<img width="100%" src="https://ghchart.rshah.org/2c9fd8/Swarlok" alt="contribution chart" />
 
 </div>
 
