@@ -27,8 +27,8 @@ class Swarlok:
         return "Building things at hackathons and leveling up in security & ML"
 ```
 
-- 🏗️ Regular at hackathons: **MU CSE Hackathon**, **IUT Techathon**, **DU Techathon 2026**, **BUP Hackathon** (team *DU_AlgoArchitects*)
-- 🚩 Playing CTFs and writing up solutions (DUCTF 2026, BUP CTF 2026)
+- 🏗️ Regular at hackathons: **MU CSE Hackathon**, **IUT Techathon**, **SUST Hackathon**, **BUP Hackathon** (team *DU_AlgoArchitects*)
+- 🚩 Playing CTFs and writing up solutions (**DUCTF 2026**, **BUP CTF 2026**) (team *DU_CyberPhantoms*)
 - 🤖 Exploring NLP: Bangla / English / Banglish harmful-content classification (HerWILL × UAP Datathon 2026)
 - 🔩 Enjoy going down to the metal: Cortex-M4 assembly, an 8-bit ALU, CRC error control
 
