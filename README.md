@@ -27,10 +27,10 @@ class Swarlok:
         return "Building things at hackathons and leveling up in security & ML"
 ```
 
-- 🏗️ Regular at hackathons: **MU CSE Hackathon**, **IUT Techathon**, **DU Techathon 2026**, **BUP Hackathon** (team *AlgoArchitects*)
-- 🚩 Playing CTFs and writing up solutions (DUCTF 2026)
+- 🏗️ Regular at hackathons: **MU CSE Hackathon**, **IUT Techathon**, **DU Techathon 2026**, **BUP Hackathon** (team *DU_AlgoArchitects*)
+- 🚩 Playing CTFs and writing up solutions (DUCTF 2026, BUP CTF 2026)
 - 🤖 Exploring NLP: Bangla / English / Banglish harmful-content classification (HerWILL × UAP Datathon 2026)
-- 🔩 Enjoy going down to the metal: 8086 assembly, an 8-bit ALU, CRC error control
+- 🔩 Enjoy going down to the metal: Cortex-M4 assembly, an 8-bit ALU, CRC error control
 
 ---
 
