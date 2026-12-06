@@ -21,7 +21,7 @@ class Swarlok:
     location  = "Dhaka, Bangladesh 🇧🇩"
     studying  = "B.Sc. in CSE @ University of Dhaka"
     interests = ["Full-stack apps", "Machine Learning", "CTFs", "Low-level systems"]
-    off_screen = "Watching or playing football ⚽"
+    off_screen = "Watching football ⚽"
 
     def current_focus(self):
         return "Building things at hackathons and leveling up in security & ML"
