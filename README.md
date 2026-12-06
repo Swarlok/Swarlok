@@ -1,11 +1,11 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=170&section=header&text=Swarlok%20Samadder&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1f14,50:14532d,100:2ea043&height=170&section=header&text=Swarlok%20Samadder&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35" alt="header" />
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1200&color=2C9FD8&center=true&vCenter=true&width=520&lines=CSE+Undergrad+%40+University+of+Dhaka;Hackathon+Builder+%F0%9F%9B%A0%EF%B8%8F;CTF+Player+%F0%9F%9A%A9;Football+Enthusiast+%E2%9A%BD" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1200&color=3FB950&center=true&vCenter=true&width=520&lines=CSE+Undergrad+%40+University+of+Dhaka;Hackathon+Builder+%F0%9F%9B%A0%EF%B8%8F;CTF+Player+%F0%9F%9A%A9;Football+Enthusiast+%E2%9A%BD" alt="Typing SVG" /></a>
 
 <p>
-  <img src="https://komarev.com/ghpvc/?username=Swarlok&label=Profile%20views&color=2c5364&style=flat" alt="profile views" />
+  <img src="https://komarev.com/ghpvc/?username=Swarlok&label=Profile%20views&color=2ea043&style=flat" alt="profile views" />
   <img src="https://img.shields.io/github/followers/Swarlok?label=Followers&style=social" alt="followers" />
 </p>
 
@@ -87,12 +87,12 @@ class Swarlok:
 
 <div align="center">
 
-<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Swarlok&theme=github_dark" alt="stats" />
-<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Swarlok&theme=github_dark" alt="most committed languages" />
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Swarlok&theme=github_dark&title_color=3fb950&icon_color=2ea043&chart_color=2ea043&bg_color=0d1117&text_color=c9d1d9" alt="stats" />
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Swarlok&theme=github_dark&title_color=3fb950&icon_color=2ea043&chart_color=2ea043&bg_color=0d1117&text_color=c9d1d9" alt="most committed languages" />
 
-<img src="https://streak-stats.demolab.com/?user=Swarlok&theme=github-dark-blue&hide_border=true" alt="streak" />
+<img src="https://streak-stats.demolab.com/?user=Swarlok&hide_border=true&background=0d1117&ring=2ea043&fire=3fb950&currStreakNum=ffffff&currStreakLabel=3fb950&sideNums=3fb950&sideLabels=c9d1d9&dates=8b949e&stroke=30363d" alt="streak" />
 
-<img width="100%" src="https://ghchart.rshah.org/2c9fd8/Swarlok" alt="contribution chart" />
+<img width="100%" src="https://ghchart.rshah.org/2ea043/Swarlok" alt="contribution chart" />
 
 </div>
 
@@ -106,8 +106,8 @@ class Swarlok:
 [![X](https://img.shields.io/badge/@swarloksamadder-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/swarloksamadder)
 [![GitHub](https://img.shields.io/badge/Swarlok-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Swarlok)
 
-<sub>Always up for a hackathon team, a CTF, or a 5-a-side match. ⚽</sub>
+<sub>Always up for a hackathon team, a CTF, or a virtual 5-a-side match. ⚽</sub>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" alt="footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2ea043,50:14532d,100:0b1f14&height=100&section=footer" alt="footer" />
 
 </div>
