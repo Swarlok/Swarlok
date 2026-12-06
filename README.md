@@ -87,12 +87,11 @@ class Swarlok:
 
 <div align="center">
 
-<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Swarlok&theme=github_dark&title_color=3fb950&icon_color=2ea043&chart_color=2ea043&bg_color=0d1117&text_color=c9d1d9" alt="stats" />
-<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Swarlok&theme=github_dark&title_color=3fb950&icon_color=2ea043&chart_color=2ea043&bg_color=0d1117&text_color=c9d1d9" alt="most committed languages" />
+<img width="100%" src="./assets/stats.svg" alt="GitHub stats: contributions, streaks and top languages" />
 
-<img src="https://streak-stats.demolab.com/?user=Swarlok&hide_border=true&background=0d1117&ring=2ea043&fire=3fb950&currStreakNum=ffffff&currStreakLabel=3fb950&sideNums=3fb950&sideLabels=c9d1d9&dates=8b949e&stroke=30363d" alt="streak" />
+<img width="100%" src="./assets/contributions.svg" alt="Animated contribution heatmap for the last year" />
 
-<img width="100%" src="https://ghchart.rshah.org/2ea043/Swarlok" alt="contribution chart" />
+<sub>Refreshed every 6 hours by a GitHub Action.</sub>
 
 </div>
 
